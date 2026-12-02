@@ -35,3 +35,6 @@ build/
 # Archivos locales del espacio de trabajo de Postman
 .postman/
 postman/globals/
+
+# Variables locales: nunca subir contraseñas
+.env
